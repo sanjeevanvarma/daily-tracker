@@ -389,8 +389,8 @@ select option{background:#1a1a26}
       <div class="chat-outer">
         <div class="chat-msgs" id="chat-msgs"></div>
         <div class="chat-bar">
-          <input type="text" id="chat-in" placeholder="Write a note or reflection…" onkeydown="if(event.key==='Enter')sendChat()"/>
-          <button class="chat-send" onclick="sendChat()">
+          <input type="text" id="chat-in" placeholder="Write a note or reflection…"/>
+          <button class="chat-send" id="chat-send-btn">
             <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" width="15" height="15"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
           </button>
         </div>
@@ -604,6 +604,7 @@ function launchApp(user){
   const el=document.getElementById('view-today');
   el.style.display='flex';el.style.flexDirection='column';
   renderToday();
+  setTimeout(attachChatListeners,500);
 }
  
 const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
@@ -630,7 +631,7 @@ window.switchView=function(v,btn){
   if(v==='today')renderToday();
   if(v==='weekly')renderWeekly();
   if(v==='monthly')renderMonthly();
-  if(v==='chat')renderChat();
+  if(v==='chat'){renderChat();attachChatListeners();}
   if(v==='diary')renderDiary();
 };
 window.changeDay=d=>{viewDate=new Date(viewDate.getTime()+d*86400000);renderToday();};
@@ -638,12 +639,20 @@ window.changeWeek=d=>{weekOff+=d;renderWeekly();};
 window.changeMonth=d=>{monthOff+=d;renderMonthly();};
 window.changeDiaryDay=d=>{diaryDate=new Date(diaryDate.getTime()+d*86400000);renderDiary();};
  
-// ── KEY FIX: getDayTasks now only adds repeatDefs if day has never been opened
-// Custom (non-repeat) tasks NEVER carry over to other days
+// getDayTasks: 
+// - If day already exists in Firebase → return as-is (never overwrite)
+// - If day does NOT exist → seed with repeatDefs ONLY for TODAY
+//   Past/future days that don't exist get empty array (user adds manually)
 function getDayTasks(k){
   if(!userData.tasks[k]){
-    // First time opening this day — seed with repeat tasks only
-    userData.tasks[k]=userData.repeatDefs.map(t=>({...t,done:false}));
+    const todayKey=dk(new Date());
+    if(k===todayKey){
+      // Only auto-seed repeat tasks for TODAY
+      userData.tasks[k]=userData.repeatDefs.map(t=>({...t,id:'r'+t.id+k,done:false}));
+    } else {
+      // For any other day — start empty, user adds their own tasks
+      userData.tasks[k]=[];
+    }
   }
   return userData.tasks[k];
 }
@@ -685,15 +694,21 @@ function renderToday(){
       wrap.appendChild(sec);
     });
   }
+  // Quick add bar - today only
   const qa=document.createElement('div');
   qa.className='quick-add';
-  qa.innerHTML=`<input type="text" id="qa-name" placeholder="Quick add task for today only…" onkeydown="if(event.key==='Enter')window.qAdd('${key}')"/>
+  qa.innerHTML=`<input type="text" id="qa-name" placeholder="Quick add task for today only…"/>
     <select id="qa-cat">
       <option value="work">Work</option><option value="health">Health</option>
       <option value="learning">Learning</option><option value="personal">Personal</option><option value="finance">Finance</option>
     </select>
-    <button class="qadd-btn" onclick="window.qAdd('${key}')">+ Add</button>`;
+    <button class="qadd-btn" id="qa-btn">+ Add</button>`;
   wrap.appendChild(qa);
+  // Attach listeners safely
+  document.getElementById('qa-name').addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();window.qAdd(key);}
+  });
+  document.getElementById('qa-btn').addEventListener('click',function(){window.qAdd(key);});
 }
  
 function tHTML(t,key){
@@ -913,6 +928,14 @@ window.saveDiaryEntry=function(){
   document.getElementById('diary-text').value='';
   saveToFirebase();renderDiary();
 };
+ 
+// Chat listeners attached once on module load
+document.getElementById('chat-in').addEventListener('keydown',function(e){
+  if(e.key==='Enter'){e.preventDefault();window.sendChat();}
+});
+document.getElementById('chat-send-btn').addEventListener('click',function(){
+  window.sendChat();
+});
  
 window.deleteDiaryEntry=function(key,idx){
   if(!confirm('Delete this diary entry?'))return;
