@@ -21,18 +21,12 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-height:100vh;font-size:14px;line-height:1.5}
 ::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:var(--bg5);border-radius:3px}
-
-/* SPLASH / LOGIN */
-.splash{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;z-index:500;
-  background-image:radial-gradient(ellipse at 20% 50%,rgba(99,102,241,0.06) 0%,transparent 60%),radial-gradient(ellipse at 80% 20%,rgba(245,200,66,0.05) 0%,transparent 50%);
-  flex-direction:column;gap:20px}
+.splash{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;z-index:500;background-image:radial-gradient(ellipse at 20% 50%,rgba(99,102,241,0.06) 0%,transparent 60%),radial-gradient(ellipse at 80% 20%,rgba(245,200,66,0.05) 0%,transparent 50%);flex-direction:column;gap:20px}
 .splash-card{background:var(--bg2);border:1px solid var(--border2);border-radius:24px;padding:44px 40px;width:400px;text-align:center;box-shadow:0 24px 80px rgba(0,0,0,0.6)}
 .splash-logo{width:60px;height:60px;background:linear-gradient(135deg,var(--gold),var(--gold2));border-radius:18px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:26px;box-shadow:0 8px 24px rgba(245,200,66,0.3)}
 .splash-card h2{font-size:26px;font-weight:800;letter-spacing:-0.5px;margin-bottom:8px}
 .splash-card p{font-size:13px;color:var(--text2);line-height:1.6;margin-bottom:28px}
-.google-btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:13px 20px;
-  background:#fff;border:none;border-radius:var(--radius-sm);cursor:pointer;font-size:14px;font-weight:600;
-  color:#1f1f1f;font-family:inherit;transition:all 0.2s;box-shadow:0 2px 12px rgba(0,0,0,0.3)}
+.google-btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:13px 20px;background:#fff;border:none;border-radius:var(--radius-sm);cursor:pointer;font-size:14px;font-weight:600;color:#1f1f1f;font-family:inherit;transition:all 0.2s;box-shadow:0 2px 12px rgba(0,0,0,0.3)}
 .google-btn:hover{transform:translateY(-1px);box-shadow:0 4px 20px rgba(0,0,0,0.4)}
 .google-btn svg{width:20px;height:20px;flex-shrink:0}
 .splash-note{font-size:11px;color:var(--text3);margin-top:16px;line-height:1.7;background:var(--bg3);border-radius:var(--radius-sm);padding:10px 12px;border:1px solid var(--border)}
@@ -41,11 +35,7 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-h
 .loading-ring{width:36px;height:36px;border:3px solid var(--border2);border-top:3px solid var(--gold);border-radius:50%;animation:spin 0.8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .loading-text{font-size:13px;color:var(--text2)}
-
-/* APP */
 .app{display:flex;height:100vh;overflow:hidden}
-
-/* SIDEBAR */
 .sidebar{width:240px;background:var(--bg2);border-right:1px solid var(--border);display:flex;flex-direction:column;flex-shrink:0;background-image:linear-gradient(180deg,rgba(99,102,241,0.04) 0%,transparent 40%)}
 .sidebar-top{padding:18px 16px 14px;border-bottom:1px solid var(--border)}
 .brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
@@ -81,8 +71,6 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-h
 .act-btn.danger:hover{background:var(--red-dim);border-color:rgba(239,68,68,0.3)}
 .sidebar-clock{font-size:10px;color:var(--text3)}
 .sidebar-clock strong{display:block;font-size:11px;color:var(--text2);font-weight:500}
-
-/* MAIN */
 .main{flex:1;display:flex;flex-direction:column;overflow:hidden}
 .topbar{padding:16px 28px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;background:var(--bg);flex-shrink:0}
 .topbar-left h2{font-size:20px;font-weight:800;letter-spacing:-0.4px}
@@ -101,8 +89,6 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-h
 .content{flex:1;overflow-y:auto;padding:24px 28px}
 .view{display:none;flex-direction:column;height:100%}
 .view.active{display:flex}
-
-/* STAT CARDS */
 .stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px}
 .stat-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);padding:18px;position:relative;overflow:hidden;transition:border-color 0.2s}
 .stat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px}
@@ -115,8 +101,6 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-h
 .sval{font-size:26px;font-weight:800;letter-spacing:-0.5px;line-height:1}
 .ssub{font-size:11px;color:var(--text2);margin-top:6px}
 .stat-card.gold .sval{color:var(--gold)}.stat-card.green .sval{color:var(--green)}.stat-card.red .sval{color:var(--red)}.stat-card.blue .sval{color:var(--blue2)}
-
-/* TASKS */
 .task-section{margin-bottom:22px}
 .section-hdr{display:flex;align-items:center;gap:10px;margin-bottom:10px}
 .section-pill{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:3px 10px;border-radius:20px}
@@ -144,14 +128,10 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-h
 .quick-add select{background:var(--bg3);border:1px solid var(--border);color:var(--text2);border-radius:5px;padding:6px 8px;font-size:12px;outline:none;cursor:pointer;font-family:inherit}
 .qadd-btn{padding:7px 14px;background:var(--gold);border:none;color:#000;font-size:12px;font-weight:700;border-radius:5px;cursor:pointer;font-family:inherit;transition:all 0.15s}
 .qadd-btn:hover{background:var(--gold2)}
-
-/* CARD */
 .card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin-bottom:18px}
 .card-hdr{padding:14px 18px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
 .card-hdr h3{font-size:14px;font-weight:700}
 .card-body{padding:18px}.card-body.p0{padding:0}
-
-/* WEEK */
 .week-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-bottom:18px}
 .day-cell{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);padding:12px 8px;text-align:center;transition:all 0.15s;position:relative;overflow:hidden}
 .day-cell.today{border-color:var(--gold);background:var(--gold-dim)}
@@ -162,8 +142,6 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-h
 .dpct.green{color:var(--green)}.dpct.amber{color:var(--amber)}.dpct.red{color:var(--red)}.dpct.dim{color:var(--text3)}
 .dbar{height:3px;background:var(--bg3);border-radius:2px;margin-top:7px;overflow:hidden}
 .dbar-fill{height:100%;border-radius:2px}
-
-/* MONTH */
 .cal-header{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:5px}
 .cal-header span{text-align:center;font-size:10px;font-weight:600;color:var(--text3);text-transform:uppercase;padding:3px 0}
 .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
@@ -172,8 +150,6 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-h
 .cal-cell.cal-empty{background:none;border-color:transparent}
 .cnum{font-size:13px;font-weight:600}.cdot{width:5px;height:5px;border-radius:50%;margin-top:3px}
 .cdot.green{background:var(--green)}.cdot.amber{background:var(--amber)}.cdot.red{background:var(--red)}.cdot.empty-dot{background:var(--bg5)}
-
-/* TABLE */
 .rtable{width:100%;border-collapse:collapse;font-size:13px}
 .rtable th{text-align:left;padding:10px 16px;border-bottom:1px solid var(--border);color:var(--text3);font-size:10px;text-transform:uppercase;letter-spacing:0.8px;font-weight:600}
 .rtable td{padding:11px 16px;border-bottom:1px solid var(--border);color:var(--text2)}
@@ -181,13 +157,9 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-h
 .rtable tr:hover td{background:var(--bg3)}
 .pbadge{padding:3px 10px;border-radius:20px;font-size:11px;font-weight:700}
 .pbadge.green{background:var(--green-dim);color:var(--green)}.pbadge.amber{background:var(--amber-dim);color:var(--amber)}.pbadge.red{background:var(--red-dim);color:var(--red)}
-
-/* HEATMAP */
 .heatmap{display:grid;grid-template-columns:repeat(13,1fr);gap:3px}
 .hm-sq{aspect-ratio:1;border-radius:3px;transition:transform 0.1s}
 .hm-sq:hover{transform:scale(1.3)}
-
-/* CHAT */
 .chat-outer{flex:1;display:flex;flex-direction:column;overflow:hidden}
 .chat-msgs{flex:1;overflow-y:auto;padding:20px 28px;display:flex;flex-direction:column;gap:12px}
 .chat-bar{padding:14px 28px;border-top:1px solid var(--border);background:var(--bg);display:flex;gap:10px}
@@ -202,12 +174,10 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-h
 .msg.bot .msg-bub{background:var(--bg2);border:1px solid var(--border);border-radius:14px 14px 14px 4px}
 .msg-time{font-size:10px;color:var(--text3);margin-top:3px;padding:0 2px}
 .msg.user .msg-time{text-align:right}
-.chat-summary{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin-top:6px}
+.chat-summary{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin-top:4px}
 .cs-title{font-weight:700;color:var(--text);margin-bottom:6px;font-size:12px}
 .cs-task{display:flex;align-items:center;gap:6px;padding:3px 0;color:var(--text2);font-size:12px}
 .cs-done{color:var(--green)}.cs-undone{color:var(--text3)}
-
-/* DIARY */
 .diary-outer{flex:1;display:flex;flex-direction:column;overflow:hidden}
 .diary-list{flex:1;overflow-y:auto;padding:20px 28px;display:flex;flex-direction:column;gap:14px}
 .diary-entry{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px}
@@ -227,42 +197,46 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-h
 .diary-submit{margin-left:auto;padding:8px 18px;background:linear-gradient(135deg,var(--gold),var(--gold2));border:none;color:#000;font-size:13px;font-weight:700;border-radius:var(--radius-sm);cursor:pointer;font-family:inherit;transition:all 0.15s}
 .diary-del{width:26px;height:26px;border-radius:5px;border:1px solid transparent;background:none;color:var(--text3);cursor:pointer;font-size:15px;display:flex;align-items:center;justify-content:center;transition:all 0.15s}
 .diary-del:hover{background:var(--red-dim);border-color:rgba(239,68,68,0.25);color:var(--red)}
-
-/* MODAL */
 .modal-bg{position:fixed;inset:0;background:rgba(0,0,0,0.8);display:none;align-items:center;justify-content:center;z-index:300;backdrop-filter:blur(4px)}
 .modal-bg.open{display:flex}
-.modal{background:var(--bg2);border:1px solid var(--border2);border-radius:18px;padding:28px;width:400px;box-shadow:var(--shadow)}
+.modal{background:var(--bg2);border:1px solid var(--border2);border-radius:18px;padding:28px;width:420px;box-shadow:var(--shadow)}
 .modal h3{font-size:16px;font-weight:800;margin-bottom:6px}
 .modal .mdesc{font-size:13px;color:var(--text2);margin-bottom:20px;line-height:1.6}
 .modal label{display:block;font-size:11px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;margin-bottom:6px;margin-top:14px}
 .modal input,.modal select{width:100%;background:var(--bg3);border:1px solid var(--border2);color:var(--text);border-radius:var(--radius-sm);padding:10px 12px;font-size:13px;outline:none;font-family:inherit;transition:border-color 0.2s}
 .modal input:focus,.modal select:focus{border-color:var(--gold)}
 .modal-footer{display:flex;gap:8px;margin-top:22px;justify-content:flex-end}
+.repeat-toggle{display:flex;align-items:center;gap:10px;margin-top:14px;padding:10px 12px;background:var(--bg3);border-radius:var(--radius-sm);border:1px solid var(--border)}
+.repeat-toggle label{font-size:12px;color:var(--text2);cursor:pointer;margin:0;text-transform:none;letter-spacing:0;font-weight:400}
+.toggle-switch{position:relative;width:36px;height:20px;flex-shrink:0}
+.toggle-switch input{opacity:0;width:0;height:0}
+.toggle-slider{position:absolute;inset:0;background:var(--bg5);border-radius:20px;cursor:pointer;transition:0.2s}
+.toggle-slider:before{content:'';position:absolute;width:14px;height:14px;left:3px;bottom:3px;background:#fff;border-radius:50%;transition:0.2s}
+.toggle-switch input:checked+.toggle-slider{background:var(--green)}
+.toggle-switch input:checked+.toggle-slider:before{transform:translateX(16px)}
 select option{background:#1a1a26}
 </style>
 </head>
 <body>
-
-<!-- SPLASH / LOGIN -->
+ 
 <div class="splash" id="splash">
   <div class="splash-card" id="login-card">
     <div class="splash-logo">✦</div>
     <h2>Daily Tracker</h2>
-    <p>Sign in with your Google account. Your data saves automatically to the cloud — accessible from any device, any laptop, forever.</p>
+    <p>Sign in with your Google account. Your data saves automatically to the cloud — accessible from any device, forever.</p>
     <button class="google-btn" onclick="signInWithGoogle()">
       <svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
       Continue with Google
     </button>
     <div class="splash-err" id="splash-err"></div>
-    <div class="splash-note"><strong>100% Automatic Cloud Save</strong><br>Every task, diary entry and chat is saved to Firebase (Google) instantly. Open on any device with the same Google account — all your data appears automatically.</div>
+    <div class="splash-note"><strong>100% Automatic Cloud Save</strong><br>Every task, diary entry and chat saved to Firebase instantly. Open on any device with same Google account — all data appears automatically.</div>
   </div>
   <div id="loading-state" style="display:none;flex-direction:column;align-items:center;gap:12px">
     <div class="loading-ring"></div>
     <div class="loading-text" id="loading-text">Signing in…</div>
   </div>
 </div>
-
-<!-- APP -->
+ 
 <div class="app" id="app" style="display:none">
   <nav class="sidebar">
     <div class="sidebar-top">
@@ -315,9 +289,8 @@ select option{background:#1a1a26}
       </div>
     </div>
   </nav>
-
+ 
   <div class="main">
-    <!-- TODAY -->
     <div id="view-today" class="view active">
       <div class="topbar">
         <div class="topbar-left"><h2 id="t-heading">Today</h2><div class="sub" id="t-sub">Loading…</div></div>
@@ -341,8 +314,7 @@ select option{background:#1a1a26}
         <div id="tasks-wrap"></div>
       </div>
     </div>
-
-    <!-- WEEKLY -->
+ 
     <div id="view-weekly" class="view">
       <div class="topbar">
         <div class="topbar-left"><h2>Weekly Report</h2><div class="sub" id="w-range">—</div></div>
@@ -371,8 +343,7 @@ select option{background:#1a1a26}
         </div>
       </div>
     </div>
-
-    <!-- MONTHLY -->
+ 
     <div id="view-monthly" class="view">
       <div class="topbar">
         <div class="topbar-left"><h2>Monthly Report</h2><div class="sub" id="m-sub">—</div></div>
@@ -412,12 +383,11 @@ select option{background:#1a1a26}
         </div>
       </div>
     </div>
-
-    <!-- CHAT -->
+ 
     <div id="view-chat" class="view">
-      <div class="topbar"><div class="topbar-left"><h2>Chat Log</h2><div class="sub">Type anything to get your real-time task summary</div></div></div>
+      <div class="topbar"><div class="topbar-left"><h2>Chat Log</h2><div class="sub">Your messages + live task summary always shown below</div></div></div>
       <div class="chat-outer">
-        <div class="chat-msgs" id="chat-msgs"><div style="text-align:center;padding:48px;color:var(--text3);font-size:13px">No messages yet. Write something!</div></div>
+        <div class="chat-msgs" id="chat-msgs"></div>
         <div class="chat-bar">
           <input type="text" id="chat-in" placeholder="Write a note or reflection…" onkeydown="if(event.key==='Enter')sendChat()"/>
           <button class="chat-send" onclick="sendChat()">
@@ -426,8 +396,7 @@ select option{background:#1a1a26}
         </div>
       </div>
     </div>
-
-    <!-- DIARY -->
+ 
     <div id="view-diary" class="view">
       <div class="topbar">
         <div class="topbar-left"><h2>My Diary</h2><div class="sub" id="diary-sub">Write about your day</div></div>
@@ -459,8 +428,8 @@ select option{background:#1a1a26}
     </div>
   </div>
 </div>
-
-<!-- ADD MODAL -->
+ 
+<!-- ADD MODAL — now with repeat toggle -->
 <div class="modal-bg" id="add-modal">
   <div class="modal">
     <h3>Add New Task</h3>
@@ -472,34 +441,39 @@ select option{background:#1a1a26}
       <option value="work">Work</option><option value="health">Health</option>
       <option value="learning">Learning</option><option value="personal">Personal</option><option value="finance">Finance</option>
     </select>
+    <!-- KEY FIX: repeat toggle -->
+    <div class="repeat-toggle">
+      <label class="toggle-switch">
+        <input type="checkbox" id="m-repeat"/>
+        <span class="toggle-slider"></span>
+      </label>
+      <label for="m-repeat">Repeat daily (show this task every day automatically)</label>
+    </div>
     <div class="modal-footer">
       <button class="btn" onclick="closeModal()">Cancel</button>
       <button class="btn btn-gold" onclick="addTask()">Add Task</button>
     </div>
   </div>
 </div>
-
-<!-- Firebase SDKs -->
+ 
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
 import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
-import { getFirestore, doc, getDoc, setDoc, updateDoc, onSnapshot, collection, query, orderBy } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
-
+import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+ 
 const firebaseConfig = {
   apiKey: "AIzaSyCwcMJf9GXXhBQeAJ9pvogTJOdMetJiV_4",
   authDomain: "my-daily-tracker-9f038.firebaseapp.com",
   projectId: "my-daily-tracker-9f038",
   storageBucket: "my-daily-tracker-9f038.firebasestorage.app",
   messagingSenderId: "250793760037",
-  appId: "1:250793760037:web:54e22f55e41b8d927fb6cc",
-  measurementId: "G-LHBRLRQZCL"
+  appId: "1:250793760037:web:54e22f55e41b8d927fb6cc"
 };
-
-const fbApp = initializeApp(firebaseConfig);
-const auth  = getAuth(fbApp);
-const db    = getFirestore(fbApp);
-
-/* ── QUOTES ── */
+ 
+const fbApp=initializeApp(firebaseConfig);
+const auth=getAuth(fbApp);
+const db=getFirestore(fbApp);
+ 
 const QUOTES=[
   {t:"The secret of getting ahead is getting started.",a:"Mark Twain"},
   {t:"It always seems impossible until it's done.",a:"Nelson Mandela"},
@@ -533,25 +507,28 @@ const QUOTES=[
   {t:"Impossible is just an opinion.",a:"Paulo Coelho"},
   {t:"Dream it. Wish it. Do it.",a:"Unknown"},
 ];
+ 
 function loadQuote(){
-  const start=new Date(new Date().getFullYear(),0,0);
-  const day=Math.floor((new Date()-start)/86400000);
+  const day=Math.floor((new Date()-new Date(new Date().getFullYear(),0,0))/86400000);
   const q=QUOTES[day%QUOTES.length];
   document.getElementById('q-text').textContent='"'+q.t+'"';
   document.getElementById('q-author').textContent='— '+q.a;
 }
-
-/* ── STATE ── */
-let currentUser=null, userData={taskDefs:[],tasks:{},chats:[],diary:{}};
+ 
+let currentUser=null;
+// userData.tasks[dateKey] = array of tasks FOR THAT DAY ONLY
+// userData.repeatDefs = tasks that repeat every day
+// userData.chats = chat messages
+// userData.diary = diary entries
+let userData={repeatDefs:[],tasks:{},chats:[],diary:{}};
 let viewDate=new Date();viewDate.setHours(0,0,0,0);
 let diaryDate=new Date();diaryDate.setHours(0,0,0,0);
 let weekOff=0,monthOff=0,selectedMood='😊';
 let unsubscribe=null;
-
+ 
 function dk(d){return d.toISOString().slice(0,10);}
 function escH(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
-
-/* ── SYNC STATUS ── */
+ 
 function setSyncStatus(s){
   const dot=document.getElementById('sync-dot');
   const lbl=document.getElementById('sync-label');
@@ -559,8 +536,7 @@ function setSyncStatus(s){
   if(s==='syncing'){dot.className='sync-dot syncing';lbl.textContent='Saving…';}
   if(s==='error'){dot.className='sync-dot error';lbl.textContent='Save error!';}
 }
-
-/* ── FIRESTORE SAVE ── */
+ 
 async function saveToFirebase(){
   if(!currentUser)return;
   setSyncStatus('syncing');
@@ -569,22 +545,20 @@ async function saveToFirebase(){
     setSyncStatus('ok');
   }catch(e){setSyncStatus('error');console.error(e);}
 }
-
-/* ── AUTH ── */
+ 
 window.signInWithGoogle=async function(){
   document.getElementById('login-card').style.display='none';
   document.getElementById('loading-state').style.display='flex';
   document.getElementById('loading-text').textContent='Signing in with Google…';
   try{
-    const provider=new GoogleAuthProvider();
-    await signInWithPopup(auth,provider);
+    await signInWithPopup(auth,new GoogleAuthProvider());
   }catch(e){
     document.getElementById('login-card').style.display='block';
     document.getElementById('loading-state').style.display='none';
     document.getElementById('splash-err').textContent='Sign-in failed: '+e.message;
   }
 };
-
+ 
 window.doSignOut=async function(){
   if(!confirm('Sign out? All your data is safely saved in Firebase.'))return;
   if(unsubscribe)unsubscribe();
@@ -593,56 +567,45 @@ window.doSignOut=async function(){
   document.getElementById('splash').style.display='flex';
   document.getElementById('login-card').style.display='block';
   document.getElementById('loading-state').style.display='none';
-  currentUser=null;userData={taskDefs:[],tasks:{},chats:[],diary:{}};
+  currentUser=null;
+  userData={repeatDefs:[],tasks:{},chats:[],diary:{}};
 };
-
+ 
 onAuthStateChanged(auth,async user=>{
   if(user){
     currentUser=user;
     document.getElementById('loading-text').textContent='Loading your data…';
     document.getElementById('login-card').style.display='none';
     document.getElementById('loading-state').style.display='flex';
-
-    // Load data from Firestore (real-time listener)
     const userRef=doc(db,'users',user.uid);
     unsubscribe=onSnapshot(userRef,snap=>{
       if(snap.exists()){
         const d=snap.data();
-        userData.taskDefs=d.taskDefs||[];
+        // Support both old format (taskDefs) and new format (repeatDefs)
+        userData.repeatDefs=d.repeatDefs||d.taskDefs||[];
         userData.tasks=d.tasks||{};
         userData.chats=d.chats||[];
         userData.diary=d.diary||{};
       }
       launchApp(user);
-    },err=>{
-      console.error(err);
-      launchApp(user);
-    });
+    },err=>{console.error(err);launchApp(user);});
   }
 });
-
+ 
 function launchApp(user){
   document.getElementById('splash').style.display='none';
   document.getElementById('app').style.display='flex';
-
-  // Set user info
   const wrap=document.getElementById('u-photo-wrap');
-  if(user.photoURL){
-    wrap.innerHTML=`<img src="${user.photoURL}" class="user-photo"/>`;
-  }else{
-    wrap.innerHTML=`<div class="user-photo-placeholder">${(user.displayName||user.email).slice(0,2).toUpperCase()}</div>`;
-  }
+  if(user.photoURL){wrap.innerHTML=`<img src="${user.photoURL}" class="user-photo"/>`;}
+  else{wrap.innerHTML=`<div class="user-photo-placeholder">${(user.displayName||user.email).slice(0,2).toUpperCase()}</div>`;}
   document.getElementById('u-name').textContent=user.displayName||'User';
   document.getElementById('u-email').textContent=user.email;
-
-  loadQuote();
-  updateClock();
-  setInterval(updateClock,10000);
-  setSyncStatus('ok');
+  loadQuote();updateClock();setInterval(updateClock,10000);setSyncStatus('ok');
+  const el=document.getElementById('view-today');
+  el.style.display='flex';el.style.flexDirection='column';
   renderToday();
 }
-
-/* ── UTILS ── */
+ 
 const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 const DS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -652,14 +615,12 @@ const TAGS={work:'tag-work',health:'tag-health',learning:'tag-learning',personal
 const PILLS={work:'pill-work',health:'pill-health',learning:'pill-learning',personal:'pill-personal',finance:'pill-finance'};
 function pctCol(p){return p>=80?'green':p>=40?'amber':'red';}
 function barCol(c){return c==='green'?'var(--green)':c==='amber'?'var(--amber)':c==='red'?'var(--red)':'var(--bg5)';}
-
 function updateClock(){
   const n=new Date();
   document.getElementById('s-date').textContent=DN[n.getDay()]+', '+n.getDate()+' '+MN[n.getMonth()];
   document.getElementById('s-time').textContent=n.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
 }
-
-/* ── NAV ── */
+ 
 window.switchView=function(v,btn){
   document.querySelectorAll('.view').forEach(el=>{el.style.display='none';el.classList.remove('active');});
   document.querySelectorAll('.nav-item').forEach(el=>el.classList.remove('active'));
@@ -676,16 +637,22 @@ window.changeDay=d=>{viewDate=new Date(viewDate.getTime()+d*86400000);renderToda
 window.changeWeek=d=>{weekOff+=d;renderWeekly();};
 window.changeMonth=d=>{monthOff+=d;renderMonthly();};
 window.changeDiaryDay=d=>{diaryDate=new Date(diaryDate.getTime()+d*86400000);renderDiary();};
-
-/* ── DAY TASKS ── */
-function ensureDay(k){if(!userData.tasks[k])userData.tasks[k]=userData.taskDefs.map(t=>({...t,done:false,custom:false}));}
-function getDayTasks(k){ensureDay(k);return userData.tasks[k];}
+ 
+// ── KEY FIX: getDayTasks now only adds repeatDefs if day has never been opened
+// Custom (non-repeat) tasks NEVER carry over to other days
+function getDayTasks(k){
+  if(!userData.tasks[k]){
+    // First time opening this day — seed with repeat tasks only
+    userData.tasks[k]=userData.repeatDefs.map(t=>({...t,done:false}));
+  }
+  return userData.tasks[k];
+}
+ 
 function getDayStats(k){
   const t=getDayTasks(k),total=t.length,done=t.filter(x=>x.done).length;
   return{total,done,pct:total===0?0:Math.round(done/total*100)};
 }
-
-/* ── TODAY ── */
+ 
 function renderToday(){
   const key=dk(viewDate),tasks=getDayTasks(key);
   const{done,total,pct}=getDayStats(key);
@@ -699,7 +666,7 @@ function renderToday(){
   document.getElementById('s-rem').textContent=total-done;
   document.getElementById('s-tot').textContent=total;
   document.getElementById('s-pct').textContent=pct+'%';
-
+ 
   const wrap=document.getElementById('tasks-wrap');
   wrap.innerHTML='';
   if(tasks.length===0){
@@ -720,7 +687,7 @@ function renderToday(){
   }
   const qa=document.createElement('div');
   qa.className='quick-add';
-  qa.innerHTML=`<input type="text" id="qa-name" placeholder="Quick add task for today…" onkeydown="if(event.key==='Enter')window.qAdd('${key}')"/>
+  qa.innerHTML=`<input type="text" id="qa-name" placeholder="Quick add task for today only…" onkeydown="if(event.key==='Enter')window.qAdd('${key}')"/>
     <select id="qa-cat">
       <option value="work">Work</option><option value="health">Health</option>
       <option value="learning">Learning</option><option value="personal">Personal</option><option value="finance">Finance</option>
@@ -728,16 +695,17 @@ function renderToday(){
     <button class="qadd-btn" onclick="window.qAdd('${key}')">+ Add</button>`;
   wrap.appendChild(qa);
 }
-
+ 
 function tHTML(t,key){
+  const repeatBadge=t.repeat?'<span style="font-size:9px;color:var(--text3);margin-left:2px">↻</span>':'';
   return`<div class="task-item ${t.done?'done':''}">
     <div class="task-cb ${t.done?'checked':''}" onclick="window.toggleTask('${key}','${t.id}')"></div>
-    <span class="task-name">${escH(t.name)}</span>
+    <span class="task-name">${escH(t.name)}${repeatBadge}</span>
     <span class="task-tag ${TAGS[t.cat]||'tag-personal'}">${t.cat}</span>
     <button class="task-del" onclick="window.delTask('${key}','${t.id}')">&#215;</button>
   </div>`;
 }
-
+ 
 window.toggleTask=function(key,id){
   const t=getDayTasks(key).find(x=>x.id===id);
   if(t){t.done=!t.done;saveToFirebase();renderToday();}
@@ -750,26 +718,37 @@ window.qAdd=function(key){
   const name=document.getElementById('qa-name').value.trim();
   const cat=document.getElementById('qa-cat').value;
   if(!name)return;
-  ensureDay(key);
-  userData.tasks[key].push({id:'c'+Date.now(),name,cat,done:false,custom:true});
+  // Quick add = today only, never repeats
+  getDayTasks(key);
+  userData.tasks[key].push({id:'c'+Date.now(),name,cat,done:false,repeat:false});
   saveToFirebase();renderToday();
 };
-
-window.openAddModal=()=>{document.getElementById('add-modal').classList.add('open');setTimeout(()=>document.getElementById('m-name').focus(),50);};
+ 
+window.openAddModal=()=>{
+  document.getElementById('m-repeat').checked=false;
+  document.getElementById('add-modal').classList.add('open');
+  setTimeout(()=>document.getElementById('m-name').focus(),50);
+};
 window.closeModal=()=>document.getElementById('add-modal').classList.remove('open');
 window.addTask=function(){
   const name=document.getElementById('m-name').value.trim();
   const cat=document.getElementById('m-cat').value;
+  const repeat=document.getElementById('m-repeat').checked;
   if(!name)return;
-  const key=dk(viewDate);ensureDay(key);
-  userData.tasks[key].push({id:'c'+Date.now(),name,cat,done:false,custom:true});
-  userData.taskDefs.push({id:'d'+Date.now(),name,cat});
+  const key=dk(viewDate);
+  const id='c'+Date.now();
+  // Add to today
+  getDayTasks(key);
+  userData.tasks[key].push({id,name,cat,done:false,repeat});
+  // If repeat is ON, also add to repeatDefs so future days get it
+  if(repeat){
+    userData.repeatDefs.push({id:'r'+Date.now(),name,cat,repeat:true});
+  }
   document.getElementById('m-name').value='';
   saveToFirebase();closeModal();renderToday();
 };
 document.getElementById('add-modal').addEventListener('click',function(e){if(e.target===this)window.closeModal();});
-
-/* ── WEEKLY ── */
+ 
 function renderWeekly(){
   const today=new Date();today.setHours(0,0,0,0);
   const mon=new Date(today);mon.setDate(today.getDate()-(today.getDay()||7)+1+weekOff*7);
@@ -786,10 +765,9 @@ function renderWeekly(){
     bestDay=DS[best.d.getDay()]+' '+best.d.getDate()+' ('+best.pct+'%)';
     worstDay=DS[worst.d.getDay()]+' '+worst.d.getDate()+' ('+worst.pct+'%)';
   }
-  const avg=wd.length?Math.round(wd.reduce((a,b)=>a+b.pct,0)/wd.length):0;
   document.getElementById('w-best').textContent=bestDay;
   document.getElementById('w-worst').textContent=worstDay;
-  document.getElementById('w-avg').textContent=avg+'%';
+  document.getElementById('w-avg').textContent=(wd.length?Math.round(wd.reduce((a,b)=>a+b.pct,0)/wd.length):0)+'%';
   document.getElementById('w-done').textContent=stats.reduce((a,b)=>a+b.done,0);
   document.getElementById('week-grid').innerHTML=days.map(d=>{
     const{pct,total}=getDayStats(dk(d));const isT=d.getTime()===today.getTime();
@@ -807,8 +785,7 @@ function renderWeekly(){
       <td>${total>0?`<span class="pbadge ${pctCol(pct)}">${pct}%</span>`:'<span style="color:var(--text3)">—</span>'}</td></tr>`;
   }).join('');
 }
-
-/* ── MONTHLY ── */
+ 
 function renderMonthly(){
   const today=new Date();today.setHours(0,0,0,0);
   const ref=new Date(today.getFullYear(),today.getMonth()+monthOff,1);
@@ -842,54 +819,66 @@ function renderMonthly(){
     return`<div class="hm-sq" style="background:${bg}" title="${dk(d)}: ${s.pct}%"></div>`;
   }).join('');
 }
-
-/* ── CHAT ── */
+ 
+// ── CHAT FIX: always shows LIVE tasks from today, never stale data
+function buildLiveSummary(){
+  const todayKey=dk(new Date());
+  const tasks=getDayTasks(todayKey);
+  const{done,total,pct}=getDayStats(todayKey);
+  const dateStr=new Date().toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'});
+  if(total===0){
+    return`<div class="msg bot"><div class="msg-bub"><div class="chat-summary">
+      <div class="cs-title">Live Task Summary — ${dateStr}</div>
+      <div style="color:var(--text3);font-size:12px;padding:4px 0">No tasks added for today yet. Go to Today and add tasks!</div>
+    </div></div></div>`;
+  }
+  const rows=tasks.map(t=>`<div class="cs-task">
+    <span class="${t.done?'cs-done':'cs-undone'}">${t.done?'✓':'○'}</span>
+    ${escH(t.name)}
+    <span style="font-size:10px;color:var(--text3);margin-left:auto">[${t.cat}]</span>
+  </div>`).join('');
+  return`<div class="msg bot"><div class="msg-bub"><div class="chat-summary">
+    <div class="cs-title">Live Task Summary — ${dateStr}</div>
+    ${rows}
+    <div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--border);font-size:12px;font-weight:700;color:var(--text)">
+      Score: ${pct}% &nbsp;·&nbsp; ${done}/${total} done
+    </div>
+  </div></div></div>`;
+}
+ 
 function renderChat(){
   const c=document.getElementById('chat-msgs');
-  if(!userData.chats.length){c.innerHTML='<div style="text-align:center;padding:48px;color:var(--text3);font-size:13px">No messages yet. Write something!</div>';return;}
-  c.innerHTML=userData.chats.map(m=>{
-    if(m.type==='summary'){
-      return`<div class="msg bot"><div class="msg-bub">
-        <div class="chat-summary">
-          <div class="cs-title">Task Summary — ${escH(m.date)}</div>
-          ${(m.tasks||[]).map(t=>`<div class="cs-task"><span class="${t.done?'cs-done':'cs-undone'}">${t.done?'✓':'○'}</span> ${escH(t.name)} <span style="font-size:10px;color:var(--text3)">[${t.cat}]</span></div>`).join('')}
-          <div style="margin-top:8px;font-size:12px;font-weight:700;color:var(--text)">Score: ${m.pct}% (${m.done}/${m.total} done)</div>
-        </div></div><div class="msg-time">${m.time}</div></div>`;
-    }
-    return`<div class="msg ${m.from}"><div class="msg-bub">${escH(m.text)}</div><div class="msg-time">${m.time}</div></div>`;
-  }).join('');
+  const msgs=userData.chats.filter(m=>m.type!=='summary');
+  let html='';
+  if(!msgs.length){
+    html='<div style="text-align:center;padding:32px;color:var(--text3);font-size:13px">No messages yet. Write something below!</div>';
+  }else{
+    html=msgs.map(m=>`<div class="msg ${m.from}"><div class="msg-bub">${escH(m.text)}</div><div class="msg-time">${m.time}</div></div>`).join('');
+  }
+  // Always append live summary at bottom — reads current tasks in real time
+  html+=buildLiveSummary();
+  c.innerHTML=html;
   c.scrollTop=c.scrollHeight;
 }
-
+ 
 window.sendChat=function(){
   const inp=document.getElementById('chat-in');
   const txt=inp.value.trim();if(!txt)return;
   const now=new Date();
-  const timeStr=now.toLocaleDateString('en-US',{month:'short',day:'numeric'})+' '+now.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
-  userData.chats.push({from:'user',text:txt,time:timeStr});
+  userData.chats.push({
+    from:'user',text:txt,
+    time:now.toLocaleDateString('en-US',{month:'short',day:'numeric'})+' '+now.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})
+  });
   inp.value='';
-  const todayKey=dk(new Date());
-  const todayTasks=getDayTasks(todayKey);
-  const{done,total,pct}=getDayStats(todayKey);
-  setTimeout(()=>{
-    userData.chats.push({
-      type:'summary',from:'bot',
-      date:new Date().toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'}),
-      tasks:todayTasks.map(t=>({name:t.name,cat:t.cat,done:t.done})),
-      done,total,pct,
-      time:new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})
-    });
-    saveToFirebase();renderChat();
-  },500);
+  saveToFirebase();
   renderChat();
 };
-
-/* ── DIARY ── */
+ 
 window.selectMood=function(m){
   selectedMood=m;
   document.querySelectorAll('.mood-btn').forEach(b=>{b.classList.remove('selected');if(b.textContent===m)b.classList.add('selected');});
 };
-
+ 
 function renderDiary(){
   const today=new Date();today.setHours(0,0,0,0);
   const key=dk(diaryDate);
@@ -898,7 +887,7 @@ function renderDiary(){
   document.getElementById('diary-sub').textContent=isToday?'Today — write about how your day went':fmtFull(diaryDate);
   const entries=(userData.diary&&userData.diary[key])||[];
   const list=document.getElementById('diary-list');
-  if(entries.length===0){
+  if(!entries.length){
     list.innerHTML='<div class="diary-empty">No diary entries for this day yet.<br>Write your first entry below!</div>';
   }else{
     list.innerHTML=entries.map((e,i)=>`
@@ -911,8 +900,9 @@ function renderDiary(){
       </div>`).join('');
   }
   document.querySelectorAll('.mood-btn').forEach(b=>{b.classList.remove('selected');if(b.textContent===selectedMood)b.classList.add('selected');});
+  list.scrollTop=list.scrollHeight;
 }
-
+ 
 window.saveDiaryEntry=function(){
   const text=document.getElementById('diary-text').value.trim();
   if(!text){alert('Please write something before saving!');return;}
@@ -923,16 +913,13 @@ window.saveDiaryEntry=function(){
   document.getElementById('diary-text').value='';
   saveToFirebase();renderDiary();
 };
-
+ 
 window.deleteDiaryEntry=function(key,idx){
   if(!confirm('Delete this diary entry?'))return;
   userData.diary[key].splice(idx,1);
   saveToFirebase();renderDiary();
 };
-
-// Init today view display
-document.getElementById('view-today').style.display='flex';
-document.getElementById('view-today').style.flexDirection='column';
 </script>
 </body>
 </html>
+ 
