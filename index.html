@@ -609,7 +609,7 @@ function launchApp(user){
   const el=document.getElementById('view-today');
   el.style.display='flex';el.style.flexDirection='column';
   renderToday();
-  setTimeout(attachChatListeners,500);
+  
 }
  
 const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
@@ -636,7 +636,7 @@ window.switchView=function(v,btn){
   if(v==='today')renderToday();
   if(v==='weekly')renderWeekly();
   if(v==='monthly')renderMonthly();
-  if(v==='chat'){renderChat();attachChatListeners();}
+  if(v==='chat'){renderChat();}
   if(v==='diary')renderDiary();
 };
 window.changeDay=d=>{viewDate=new Date(viewDate.getTime()+d*86400000);renderToday();};
