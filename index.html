@@ -526,7 +526,12 @@ let diaryDate=new Date();diaryDate.setHours(0,0,0,0);
 let weekOff=0,monthOff=0,selectedMood='😊';
 let unsubscribe=null;
  
-function dk(d){return d.toISOString().slice(0,10);}
+function dk(d){
+  const y=d.getFullYear();
+  const m=String(d.getMonth()+1).padStart(2,'0');
+  const day=String(d.getDate()).padStart(2,'0');
+  return `${y}-${m}-${day}`;
+}
 function escH(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
  
 function setSyncStatus(s){
